@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://c4o77yu1kc2hx"]
+
+[ext_resource type="Script" uid="uid://bdqn05rnhmshc" path="res://Scenes/Misc/prompt.gd" id="1_0rhgp"]
+
+[node name="Prompt" type="Node2D" unique_id=2109778943]
+script = ExtResource("1_0rhgp")
+
+[node name="Label" type="Label" parent="." unique_id=1647538218]
+offset_left = 268.0
+offset_top = 17.0
+offset_right = 369.0
+offset_bottom = 40.0
+text = "Hello, _______!"

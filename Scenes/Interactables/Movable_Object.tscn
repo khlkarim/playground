@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://5qxvhqjf05a5"]
+
+[ext_resource type="Texture2D" uid="uid://bw36ig60cpuaq" path="res://Art/Sprites/Square.png" id="1_iahle"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6pg1g"]
+
+[node name="RigidBody2D" type="RigidBody2D" unique_id=264280162]
+lock_rotation = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1230864817]
+shape = SubResource("RectangleShape2D_6pg1g")
+
+[node name="Square" type="Sprite2D" parent="." unique_id=1030175802]
+position = Vector2(-3.3333344, -3.333333)
+scale = Vector2(6.666666, 6.666666)
+texture = ExtResource("1_iahle")

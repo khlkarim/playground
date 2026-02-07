@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bpaski42156xs"]
+
+[ext_resource type="Script" uid="uid://bcaeqyj47cbfg" path="res://Scenes/Interactables/Surveillance_Camera.gd" id="1_la15v"]
+
+[node name="Node2D" type="Node2D" unique_id=2087773302]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1821857730]
+script = ExtResource("1_la15v")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Area2D" unique_id=559657514]
+polygon = PackedVector2Array(0, 0, 10, 10, 14, 0, 10, -10)
+
+[connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
+[connection signal="body_exited" from="Area2D" to="Area2D" method="_on_body_exited"]

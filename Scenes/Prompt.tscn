@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://ca1ch33gqoesc"]
+
+[ext_resource type="Script" uid="uid://c6qxri6duukgt" path="res://Scenes/prompt_ui.gd" id="1_5qpki"]
+
+[node name="Prompt_layer" type="CanvasLayer" unique_id=2027810698]
+layer = 2
+
+[node name="GameUI" type="Control" parent="." unique_id=1866088234 node_paths=PackedStringArray("money_label") groups=["PromptUI"]]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5qpki")
+money_label = NodePath("Label")
+
+[node name="Label" type="Label" parent="GameUI" unique_id=28532369]
+layout_mode = 0
+offset_left = 115.0
+offset_top = 18.0
+offset_right = 209.0
+offset_bottom = 41.0
+text = "Hello, ______!"
+horizontal_alignment = 1
+vertical_alignment = 1
